@@ -45,9 +45,16 @@ a = (40 + 80) / 2
 a = 60 mm
 
 ## IMAGES
-[Spur Gear Assembly](Images/spur-gear-assembly.png)
-[Gear 1](Images/gear-1.png)
-[Gear 2](Images/gear-2.png)
+## Images
+
+### Spur Gear Assembly
+![Spur Gear Assembly](./Screenshot%202026-12-14%20002750.png)
+
+### Gear 1
+![Gear 1](./Screenshot%202026-12-14%20002633.png)
+
+### Gear 2
+![Gear 2](./Screenshot%202026-12-14%20002545.png)
 ## Overview
 A CAD assembly of two external spur gears
 created using Onshape.

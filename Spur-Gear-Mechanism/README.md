@@ -22,10 +22,11 @@ In Progress
 - rotation direction : opposite
 
 ## Documentation
-DRAWINGS:
-   ### Gear 1   :pdf
-   ### Gear 2   :pdf
-   ### assembly : pdf
+## Technical Drawings
+
+- [Gear 1 – Technical Drawing](./Drawing%201.pdf)
+- [Gear 2 – Technical Drawing](./Drawing%202.pdf)
+- [Gear Assembly – Technical Drawing](./Drawing%203.pdf)
 IMAGES
 CALCULATIONS
 

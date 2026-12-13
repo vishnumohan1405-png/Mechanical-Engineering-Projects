@@ -1,7 +1,7 @@
 # Spur Gear Mechanism
 
 ## Project Status
-In Progress
+completed
 
 ## gear specifications
 ### gear 1
